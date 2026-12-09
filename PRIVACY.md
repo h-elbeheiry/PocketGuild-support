@@ -1,6 +1,6 @@
 # Pocket Guild Privacy Policy
 
-Effective date: November 10, 2026
+Effective date: December 9, 2026
 
 Pocket Guild is published by Hussein Elbeheiry. For privacy questions, contact hussein@elbeheiry.dev.
 
@@ -17,6 +17,8 @@ If you choose to copy or share a save file, you choose the recipient or service,
 ## Purchases and RevenueCat
 
 Apple processes the optional one-time Full Game Unlock. We use RevenueCat to validate purchases, restore access, handle purchase-status changes such as refunds, and report sales. RevenueCat receives purchase and transaction information, a randomly generated app customer identifier, and technical app, operating-system, and store information needed to provide the service. This is used for app functionality, fraud prevention, and purchase analytics. The app does not send RevenueCat your name, email address, or gameplay save, and disables the SDK's automatic device-identifier collection.
+
+Starting with version 1.1.1, App Store builds of Pocket Guild send an Apple AdServices attribution token to RevenueCat. RevenueCat asks Apple whether an Apple Ads campaign led to the install. When Apple attributes the install, RevenueCat can associate the campaign and available ad group or keyword information with purchases to measure the performance of our ads. This uses Apple’s standard attribution.
 
 RevenueCat may communicate with its servers when the app opens and during purchase or restore operations, including before a purchase is made. Purchase ownership information is also cached on the device. Apple handles payment details; the developer does not receive your payment-card information. Restoring a purchase recovers ownership, not your locally stored game progress.
 
