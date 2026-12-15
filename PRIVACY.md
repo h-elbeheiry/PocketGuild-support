@@ -1,12 +1,12 @@
 # Pocket Guild Privacy Policy
 
-Effective date: December 9, 2026
+Effective date: December 14, 2026
 
 Pocket Guild is published by Hussein Elbeheiry. For privacy questions, contact hussein@elbeheiry.dev.
 
 ## Information stored on your device
 
-Pocket Guild stores game progress and preferences locally on your device. This includes heroes, equipment, gold, world progress, tutorial status, and preferences. No game account is required. Game progress is not uploaded to the developer. The app has no advertising SDKs and does not use purchase data for cross-app advertising tracking. Purchase management uses RevenueCat as described below.
+Pocket Guild stores game progress and preferences locally on your device. This includes heroes, equipment, gold, world progress, tutorial status, and preferences. No game account is required. Your save file stays local. Optional usage analytics can share a summary of milestones as described below. The app has no advertising SDKs and does not use purchase data for cross-app advertising tracking. Purchase management uses RevenueCat as described below.
 
 Local data remains until you remove the app. iOS backups may include this data according to your Apple backup settings. Apple manages those backups under its own terms and privacy policy.
 
@@ -23,6 +23,12 @@ Starting with version 1.1.1, App Store builds of Pocket Guild send an Apple AdSe
 RevenueCat may communicate with its servers when the app opens and during purchase or restore operations, including before a purchase is made. Purchase ownership information is also cached on the device. Apple handles payment details; the developer does not receive your payment-card information. Restoring a purchase recovers ownership, not your locally stored game progress.
 
 RevenueCat processes purchase information under its privacy policy: https://www.revenuecat.com/privacy. Apple processes purchases and backups under its own policies: https://www.apple.com/legal/privacy/. Contact the developer below with questions or requests concerning purchase information associated with this app. Purchase records may need to be retained for restoration, refunds, and applicable store obligations.
+
+## Optional usage analytics
+
+Starting in version 1.3.0, usage analytics is off by default. You can enable or disable it in Settings. If enabled, RevenueCat receives gameplay summaries associated with its app customer ID. These include whether you upgraded from Godot, onboarding completion, region and stage, hero and guild development, equipment use, chapter and guardian milestones, approximate active time and tapping, menus used, where the Full Game screen opened, and purchase or restore outcomes. We use these summaries to understand player progression and improve the game and purchase experience. No save file, exact gold balance, player-entered text or contact details are included.
+
+Turning this off stops new optional reports and asks RevenueCat to clear the custom profile fields when the SDK next syncs. It does not delete prior reports, store records or required purchase data. Purchase processing, restoration and the Apple Ads measurement described above are independent of this setting.
 
 ## Support and diagnostics
 
